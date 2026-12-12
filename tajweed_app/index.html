@@ -3,24 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tajweed Practice</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; text-align: center; color: #333; }
-    h1 { color: #1D9E75; }
-    a { color: #1D9E75; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .links { margin-top: 2em; }
-    .links a { display: block; margin: 1em 0; font-size: 1.2em; }
-  </style>
+  <title>Tajweed Practice — Features, On-Device AI &amp; Sources | Ebaid LLC</title>
+  <meta name="description" content="Read, learn, and memorize the Quran with color-coded Tajweed guidance, a 604-page Madinah Mushaf, and 100% offline, private on-device AI speech recognition.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../arabic-grammar/styles.css?v=20261212">
 </head>
 <body>
-  <h1>Tajweed Practice</h1>
-  <p>A Quran learning app with color-coded tajweed rules, multiple reciters, translations, and Tafseer.</p>
-  <p>Developed by Ebaid LLC</p>
-  <div class="links">
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms-of-use.html">Terms of Use</a>
-    <a href="support.html">Support</a>
-  </div>
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="site-nav-inner">
+      <a href="https://ebaidllc.com/" class="logo">Ebaid<span>LLC</span></a>
+      <a href="https://ebaidllc.com/#apps" class="back-link">← All Apps</a>
+    </div>
+  </nav>
+  <main>
+    <header class="hero-header">
+      <h1>
+        <span>Tajweed Practice</span>
+        <span class="hero-subtitle">Color-Coded Tajweed &amp; Private On-Device AI Memorization</span>
+      </h1>
+      <p>Read, understand, and memorize the Quran with an ayah-by-ayah reader, a 604-page Madinah Mushaf with color-coded Tajweed rules, interactive quizzes, audio recitations, Tafseer, and translations across 8 languages. Developed by Ebaid LLC for iOS and Android.</p>
+      <div class="tag-row">
+        <span class="tag">On-Device AI Memorization</span>
+        <span class="tag">100% Offline Voice Privacy</span>
+        <span class="tag">Color-Coded Tajweed &amp; Quizzes</span>
+        <span class="tag">604-Page Mushaf · 8 Languages</span>
+      </div>
+      <div class="store-links">
+        <a class="store-button" href="https://apps.apple.com/app/id6794283460" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+        <a class="store-button secondary" href="https://play.google.com/store/apps/details?id=com.ebaidllc.tajweed_practice" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="ai-privacy">
+      <h2 id="ai-privacy">Private On-Device AI Memorization</h2>
+      <div class="review-box">
+        <h3>100% Offline Voice Recognition · Never Generates Scripture</h3>
+        <p>Recite any surah from memory while a fine-tuned Quran speech-recognition model bundled inside the app follows your voice in real time and reveals verified Mushaf words as you speak.</p>
+        <p class="muted">Released App Store and Google Play builds process voice audio entirely on your device—recordings are never saved, uploaded, or shared, and AI only matches spoken words to reveal verified Uthmani Mushaf text without generating or altering scripture.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="tajweed-sources">
+      <h2 id="tajweed-sources">Content Sources &amp; Attribution</h2>
+      <p>Tajweed Practice relies on established Quranic text, recitation, and open-source speech foundations:</p>
+      <div class="source-list">
+        <div class="source-card">
+          <div class="source-header">
+            <h3>Quran.Foundation Content API &amp; Audio CDN</h3>
+            <span class="source-meta">Scripture, Tajweed Markup, Tafseer &amp; Audio</span>
+          </div>
+          <p class="source-author">Quran.Foundation (Quran.com ecosystem)</p>
+          <p>Provides Uthmani Quran text, 604-page Madinah Mushaf line mappings, word-by-word data, color-coded Tajweed markup, translations across 8 languages, verse-by-verse Tafseer, and downloadable recitations. Tajweed Practice is independently operated by Ebaid LLC and is not an official Quran.Foundation or Quran.com application.</p>
+        </div>
+
+        <div class="source-card">
+          <div class="source-header">
+            <h3>Classical Quran Recitations &amp; Pronunciation Examples</h3>
+            <span class="source-meta">Recitation Audio</span>
+          </div>
+          <p class="source-author">Renowned Qaris including Shaykh Mahmoud Khalil Al-Husary (Al-Muallim)</p>
+          <p>Includes full surah recitations from multiple renowned reciters and targeted Tajweed rule pronunciation examples from Shaykh Mahmoud Khalil Al-Husary (Al-Muallim), with offline download support.</p>
+        </div>
+
+        <div class="source-card">
+          <div class="source-header">
+            <h3>Fine-Tuned On-Device Quran Whisper Model</h3>
+            <span class="source-meta">On-Device Speech Recognition</span>
+          </div>
+          <p class="source-author">Open-source Whisper architecture fine-tuned for Quranic Arabic (<code>whisper-base-ar-quran</code>)</p>
+          <p>Bundled locally inside the app and accelerated on-device (Apple Metal on iOS, ARM KleidiAI / Vulkan on Android) for private, offline Hifz word tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="support.html">Support</a>
+    </div>
+  </main>
 </body>
 </html>
